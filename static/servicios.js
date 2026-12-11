@@ -16,7 +16,7 @@ document.addEventListener("DOMContentLoaded", () => {
       servicios = JSON.parse(datosLS);
       renderServicios();
     } else {
-      fetch("../data/servicios.json")
+      fetch("data/servicios.json")
         .then(response => response.json())
         .then(data => {
           servicios = data;

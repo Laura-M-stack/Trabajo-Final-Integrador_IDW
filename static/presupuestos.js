@@ -15,7 +15,7 @@ document.addEventListener("DOMContentLoaded", () => {
       servicios = JSON.parse(servLS);
       renderServiciosCheckbox();
     } else {
-      fetch("../data/servicios.json")
+      fetch("data/servicios.json")
         .then(r => r.json())
         .then(data => {
           servicios = data;
@@ -28,7 +28,7 @@ document.addEventListener("DOMContentLoaded", () => {
     if (presLS) {
       presupuestos = JSON.parse(presLS);
     } else {
-      fetch("../data/presupuestos.json")
+      fetch("data/presupuestos.json")
         .then(r => r.json())
         .then(data => {
           presupuestos = data;
@@ -42,7 +42,7 @@ document.addEventListener("DOMContentLoaded", () => {
       salones = JSON.parse(salLS);
       renderSalones();
     } else {
-      fetch("../data/salones.json")
+      fetch("data/salones.json")
         .then(r => r.json())
         .then(data => {
           salones = Array.isArray(data) ? data : data.salones;

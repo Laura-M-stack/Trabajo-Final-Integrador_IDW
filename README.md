@@ -3,6 +3,10 @@
 ## Descripción General
 El sistema de administración **Salones Spider-Kitty** proporciona una solución integral para la gestión de espacios destinados a fiestas infantiles. Esta plataforma permite el control centralizado de los recursos disponibles, facilitando las operaciones administrativas mediante una interfaz intuitiva.
 
+## Demo
+
+[Ver online en GitHub Pages](https://laura-m-stack.github.io/Trabajo-Final-Integrador_IDW/)
+
 ## Características Técnicas
 
 ### Stack Tecnológico
@@ -66,7 +70,7 @@ El sistema de administración **Salones Spider-Kitty** proporciona una solución
 - Los datos se almacenan en `localStorage`, con ejemplos cargados desde `data/presupuestos.json` si el almacenamiento está vacío.
 
 #### Persistencia sin backend
-- Para garantizar que los datos se visualicen en la demo en Netlify, se utilizan archivos `.json` públicos como fuente inicial.
+- Para garantizar que los datos se visualicen en la demo publicada, se utilizan archivos `.json` públicos como fuente inicial.
 - Luego, la información permanece guardada en el navegador mediante `localStorage`.
 
 ## Equipo de Desarrollo
