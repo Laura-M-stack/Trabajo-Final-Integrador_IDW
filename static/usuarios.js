@@ -2,7 +2,7 @@
 const token = sessionStorage.getItem("accessToken");
 if (!token) {
   alert("Acceso no autorizado");
-  window.location.href = "../login.html";
+  window.location.href = "login.html";
 }
 
 // Cargar usuarios desde dummyjson.com
