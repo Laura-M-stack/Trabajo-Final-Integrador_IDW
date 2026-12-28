@@ -1,7 +1,7 @@
 // ===== VERIFICACIÓN DE AUTENTICACIÓN =====
 const token = sessionStorage.getItem("accessToken");
 if (!token) {
-  alert("Debes iniciar sesión para acceder al panel de administración");
+  alert("Tenés que iniciar sesión para entrar al panel de administración");
   window.location.href = "login.html";
   throw new Error("Redirigiendo a login");
 }
@@ -25,7 +25,7 @@ document.addEventListener("DOMContentLoaded", () => {
   document.getElementById("btnNuevoSalon").addEventListener("click", () => {
     editMode = false;
     currentEditIndex = null;
-    modalTitle.textContent = "Nuevo Salón";
+    modalTitle.textContent = "Nuevo salón";
     formSalon.reset();
     imagenPreview.style.display = "none";
     salonModal.show();
@@ -62,7 +62,7 @@ document.addEventListener("DOMContentLoaded", () => {
       isNaN(capacidad) ||
       (!imagenFile && !editMode)
     ) {
-      mostrarAlerta("Complete todos los campos requeridos", "danger");
+      mostrarAlerta("Completá todos los campos obligatorios", "danger");
       return;
     }
 
@@ -132,7 +132,7 @@ document.addEventListener("DOMContentLoaded", () => {
     currentEditIndex = index;
     const salon = salones[index];
 
-    modalTitle.textContent = "Editar Salón";
+    modalTitle.textContent = "Editar salón";
     document.getElementById("nombre").value = salon.nombre;
     document.getElementById("precio").value = salon.precio;
     document.getElementById("capacidad").value = salon.capacidad;
